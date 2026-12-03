@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#091F31" />
+  <title>GuardiãoDigital — Proteção contra golpes digitais</title>
+  <meta name="description" content="Cole uma mensagem suspeita e o GuardiãoDigital verifica sinais de golpe para você." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 4 42 11v11c0 11-7.5 19-18 22C13.5 41 6 33 6 22V11z' fill='%230A66E6'/%3E%3Cpath d='m16 24 5.5 5.5L33 17' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+
+  <!-- A fonte opcional (Google Fonts) é carregada por js/app.js, sem scripts inline, para o CSP funcionar. -->
+
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <div class="shell">
+    <aside class="sidebar">
+      <a href="#/" class="brand" aria-label="GuardiãoDigital, página inicial">
+        <svg class="brand__mark" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2F8BFF"/>
+              <stop offset="1" stop-color="#0A55C8"/>
+            </linearGradient>
+          </defs>
+          <path d="M24 4 42 11v11c0 11-7.5 19-18 22C13.5 41 6 33 6 22V11z" fill="url(#brandGrad)"/>
+          <path d="m16 24 5.5 5.5L33 17" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+        <span class="brand__text">Guardião<b>Digital</b></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#/" data-route="/" data-icon="home"><span class="nav-ico"></span><span class="nav-label">Início</span></a></li>
+          <li><a href="#/historico" data-route="/historico" data-icon="clock"><span class="nav-ico"></span><span class="nav-label">Histórico</span></a></li>
+          <li class="nav-group" aria-hidden="true">Familiar</li>
+          <li><a href="#/familiar" data-route="/familiar" data-icon="user"><span class="nav-ico"></span><span class="nav-label">Meu Guardião</span></a></li>
+          <li><a href="#/central" data-route="/central" data-icon="bell"><span class="nav-ico"></span><span class="nav-label">Central do Familiar</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar__tip">
+        <span class="sidebar__tip-icon" id="tipIcon" aria-hidden="true"></span>
+        <p>Nunca informe senhas, códigos de SMS ou dados de cartão por mensagem.</p>
+        <a class="pill pill--soft" href="#/">Verificar mensagem</a>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <a href="#/" class="brand brand--mobile" aria-label="GuardiãoDigital, página inicial">
+          <svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true" focusable="false">
+            <path d="M24 4 42 11v11c0 11-7.5 19-18 22C13.5 41 6 33 6 22V11z" fill="#0A66E6"/>
+            <path d="m16 24 5.5 5.5L33 17" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+          <span class="brand__text">Guardião<b>Digital</b></span>
+        </a>
+
+        <div class="topbar__actions">
+          <a class="pill pill--yellow" href="#/familiar">Meu Guardião</a>
+          <a class="bell" href="#/central" id="bellLink" aria-label="Alertas enviados ao familiar">
+            <span id="bellIcon" aria-hidden="true"></span>
+            <span class="bell__badge" id="bellBadge" hidden>0</span>
+            <span class="bell__text">Alertas</span>
+          </a>
+        </div>
+      </header>
+
+      <main id="conteudo-principal" class="app-main">
+        <div id="app" class="container" tabindex="-1"></div>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__inner">
+          <p class="footer__main"><strong>O GuardiãoDigital é uma ferramenta preventiva e pode cometer erros.</strong> Em caso de dúvida, confirme com alguém de confiança antes de enviar dinheiro ou dados.</p>
+          <p class="footer__sub">Nunca informe senhas, códigos recebidos por SMS ou dados de cartão por mensagem. Protótipo acadêmico — Projeto Integrador: Soluções Tecnológicas para Desafios da Sociedade.</p>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

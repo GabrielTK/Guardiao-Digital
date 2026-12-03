@@ -1,0 +1,10 @@
+
+node_modules/
+.env
+**/.env
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/*.sqlite*
+.DS_Store
+npm-debug.log*
+dist/

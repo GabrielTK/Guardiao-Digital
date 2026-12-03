@@ -1,0 +1,16 @@
+{
+  "name": "guardiao-digital-backend",
+  "version": "1.0.0",
+  "description": "Backend do GuardiãoDigital - API de análise de mensagens suspeitas para prevenção de golpes contra idosos",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --experimental-sqlite src/server.js",
+    "dev": "node --experimental-sqlite --watch src/server.js",
+    "test": "node --experimental-sqlite --test \"test/*.test.js\""
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT"
+}

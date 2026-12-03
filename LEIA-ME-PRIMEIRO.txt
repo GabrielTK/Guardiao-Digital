@@ -1,0 +1,14 @@
+COMO ABRIR O GUARDIAO DIGITAL
+
+1) Instale o Node.js (versao 22.5 ou mais nova) em https://nodejs.org  (so na primeira vez)
+2) Windows: de dois cliques em  INICIAR-WINDOWS.bat
+   Mac/Linux: de dois cliques em INICIAR-MAC-LINUX.command
+3) O navegador abre sozinho em http://localhost:3001
+
+PARA ATIVAR O LEITOR DE PRINTS (opcional, gratis):
+ - Crie uma chave em https://aistudio.google.com/apikey
+ - Abra o arquivo backend/.env no Bloco de Notas
+ - Cole a chave depois de GEMINI_API_KEY=   (sem aspas e sem espacos)
+ - Feche e abra o programa de novo
+
+Sem a chave, tudo funciona, menos o botao "Enviar print da conversa".
